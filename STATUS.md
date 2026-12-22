@@ -1,6 +1,6 @@
 # STATUS: Springs Dry Pros (waterdamagerestorationcoloradosprings.us)
 
-**Last updated:** 2026-12-22 · **Current build:** Build 5 complete · **Repo:** github.com/anjam775/WaterDamageColoradoSpringsCO
+**Last updated:** 2026-12-22 · **Current build:** Build 6 in progress (launch prep done, waiting on owner items) · **Repo:** github.com/anjam775/WaterDamageColoradoSpringsCO
 
 Updated after every step and build. Every step is also logged in `RECORD_REGISTER.md`.
 
@@ -27,7 +27,7 @@ Updated after every step and build. Every step is also logged in `RECORD_REGISTE
 - Build 3: last 4 service pages
 - Build 4: locations hub and 6 area pages
 
-## Current step: Build 5 (done)
+## Previous step: Build 5 (done)
 - Guides hub, 5 guides and a 73-term glossary; "Guides" added to the menu, both added to the footer
 
 | Page | Primary keyword (Semrush US, Dec 22 2026) | Words | Longest page read (est.) |
@@ -43,10 +43,21 @@ Updated after every step and build. Every step is also logged in `RECORD_REGISTE
 - Audit: 0 issues on 32 pages, sitemap 31 URLs. Reading grades 5.5-7.4 on the guides
 - Prices shown in the cost and flood guides are published figures credited to HomeAdvisor, Kin and the state, not quotes
 - **Re-check by March 19, 2027:** the flood guide says federal flood insurance is authorized through that date
-- Home page is about 2,120 words, over the 1,800 target
 
-## Next step: Build 6 (launch)
-All planned pages are built. Launch needs the owner items below.
+## Current step: Build 6 (launch), in progress
+Done:
+- `LAUNCH.md`: the full go-live checklist
+- `scripts/set_phone.py`: changes the phone number across the site in one command
+- `scripts/launch_check.py`: go or no-go check. Today it fails on one line only, the temporary phone number
+- Security headers allow Cloudflare Web Analytics
+- Home page trimmed from 2,123 to 1,800 words
+- Contact form code retested with a simulated email service: missing keys, bad ZIP, good lead and spam all behave correctly
+- Domain checked again: no registry record on 2026-12-22
+
+Waiting: phone number, domain, Cloudflare project, Resend key and lead inbox. **Do not connect the domain while the temporary number is on the site.**
+
+## Next step
+Owner: steps 1 and 3 in `LAUNCH.md`. Then Claude sets the phone number.
 
 ## Needed from the owner
 - [ ] Register the domain at Spaceship

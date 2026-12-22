@@ -8,3 +8,4 @@ Static referral site for water damage restoration in Colorado Springs, CO: water
 - Audit: `python3 scripts/audit.py` must report `ISSUES: 0` before pushing.
 - Cloudflare Pages: no build command, output directory `public`. `functions/` provides `/api/lead` (set `RESEND_API_KEY` and `LEAD_TO_EMAIL`).
 - Progress: `STATUS.md`. Full step log: `RECORD_REGISTER.md`. Site plan: `PLAN.md`.
+- Launch: follow `LAUNCH.md`. Change the phone with `python3 scripts/set_phone.py 719XXXXXXX`, then run `python3 scripts/launch_check.py`.
