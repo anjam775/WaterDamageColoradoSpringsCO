@@ -1,0 +1,18 @@
+# Record Register: Springs Dry Pros
+
+Every step is logged here, newest last, and updated after each step and build.
+
+| # | Date | Step | What was done | Result / files | Next |
+|---|---|---|---|---|---|
+| 1 | 2026-12-21 | Niche check | Checked "water main replacement, Colorado Springs" in Semrush and Helpful-tortoise | Too small for its own site (360/mo for the water line group) | Compare niches |
+| 2 | 2026-12-22 | Niche comparison | Compared water damage, mold, sewer + water line, water heater and leak detection in Colorado Springs | Water damage: 720/mo main keyword, KD 22, top payout $358.50 per call | Owner decision |
+| 3 | 2026-12-22 | Owner decision | Owner chose water damage for this repo; sewer + water line will be a separate site in the same city | Repo WaterDamageColoradoSpringsCO, empty | Plan |
+| 4 | 2026-12-22 | Keyword plan | Semrush for flood, mold and cleanup terms (website, not the connector) | About 2,960/mo more in flood terms; 8 service pages planned | Domain and brand |
+| 5 | 2026-12-22 | Domain and brand | .us registry lookup; web search for brand conflicts | waterdamagerestorationcoloradosprings.us had no record; waterdamagecoloradosprings.us taken; Springs Dry Pros had no exact match | Approval |
+| 6 | 2026-12-22 | Approval | Owner approved brand, domain, LeadSmart routing and Build 1 | Intake confirmed; phone still needed | Research |
+| 7 | 2026-12-22 | Local and legal research | EPA, Colorado Division of Insurance, CDPHE, USGS, Colorado Springs Utilities, Colorado statutes; two competitor pages | Facts and sources listed in PLAN.md | Build system |
+| 8 | 2026-12-22 | Build 1: setup | Build and audit scripts adapted from SewerLinePeoriaAZ; new design, logo, hero illustration, icons, social image | `scripts/`, `static/` | Pages |
+| 9 | 2026-12-22 | Build 1: pages | Home, About, Contact, Disclaimer, Editorial policy, Privacy, Terms, Accessibility, 404 | 9 pages; sitemap 8 URLs | Technical |
+| 10 | 2026-12-22 | Build 1: technical | JSON-LD, sitemap, robots, headers, manifest, `/api/lead` form function | Form function tested with a simulated email service, not a live send | Audit |
+| 11 | 2026-12-22 | Build 1: audit | Automated audit; browser check at 360, 768 and 1280 px; reading level; color contrast | Fixed: home page trimmed from 2,110 to 1966 words (FAQ and sources included), sideways scroll on 3 legal pages at 360 px, About page reading level. Final: 0 issues | Push |
+| 12 | 2026-12-22 | Build 1: records and push | STATUS, PLAN, README and this register written; all files committed and pushed | Build 1 in repo | Build 2: services hub + 4 service pages |

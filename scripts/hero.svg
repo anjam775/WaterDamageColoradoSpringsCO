@@ -1,0 +1,18 @@
+<svg class="hero-art" role="img" aria-label="Illustration of a house below red rock and mountain peaks with water pooling in its basement" viewBox="0 0 520 400" width="520" height="400" xmlns="http://www.w3.org/2000/svg">
+<rect width="520" height="400" rx="14" fill="#dbe8f2"/>
+<path d="M0 210 95 96l38 40 62-84 74 92 44-38 90 74 117-66v116H0z" fill="#93a9c0"/>
+<path d="m195 52 26 33-15 12-14-10-18 18-8-10zM95 96l17 18-18 8-14-7z" fill="#fff"/>
+<path d="M0 240V204l28-58q8-12 16 2l10 40 16-76q8-16 17 0l16 82 18-34q8-8 14 4l22 76zM382 240l22-54q8-10 14 2l12 24 18-70q8-14 16 0l18 62 38-22v58z" fill="#c4553a"/>
+<path d="m44 148 10 40 16-76-4 128H52zM448 142l-4 98h22l-2-98q-8-14-16 0z" fill="#a03e28" opacity=".55"/>
+<rect y="236" width="520" height="164" fill="#8a6a55"/><rect y="236" width="520" height="12" fill="#6d8a5b"/>
+<path d="M150 236v116h220V236z" fill="#f4efe8"/>
+<path d="M156 304q18-9 36 0t36 0 36 0 34 0 34 0 32 0v42H156z" fill="#3f83bd"/>
+<path d="M156 304q18-9 36 0t36 0 36 0 34 0 34 0 32 0" fill="none" stroke="#a9d3ee" stroke-width="4"/>
+<path d="M150 236v116h220V236" fill="none" stroke="#5b4638" stroke-width="10"/>
+<rect x="150" y="150" width="220" height="86" fill="#fffaf3"/><path d="M132 154 260 78l128 76z" fill="#17263d"/>
+<rect x="238" y="176" width="44" height="60" fill="#b23a1e"/><circle cx="273" cy="207" r="3" fill="#fff"/>
+<g fill="#bcd6ea" stroke="#17263d" stroke-width="4"><rect x="172" y="172" width="42" height="36"/><rect x="306" y="172" width="42" height="36"/></g>
+<path d="M326 244v22h-24" fill="none" stroke="#7d8894" stroke-width="9"/><path d="M302 262v14" stroke="#7d8894" stroke-width="9"/>
+<path d="M302 282v20" stroke="#3f83bd" stroke-width="7" stroke-linecap="round" stroke-dasharray="7 9"/>
+<g transform="translate(176 296) rotate(-6)"><rect width="38" height="26" fill="#c79a63"/><path d="M0 9h38" stroke="#94703f" stroke-width="3"/></g>
+</svg>

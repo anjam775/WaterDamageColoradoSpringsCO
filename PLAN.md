@@ -1,0 +1,51 @@
+# Site plan: Springs Dry Pros
+
+Data: Semrush US database, Dec 21-22 2026. Payouts: Helpful-tortoise coverage, top payout per ZIP (not a LeadSmart rate, not guaranteed).
+
+## 1. Sitemap and keyword map
+
+| URL | Primary keyword (vol / KD) | Secondary keywords | Build |
+|---|---|---|---|
+| / | water damage restoration colorado springs (720 / 22) | water damage colorado springs (320 / 26), water damage restoration colorado springs co (260 / 31), water damage repair colorado springs (210 / 45) | 1 ✅ |
+| /services/ | water damage restoration company colorado springs (140 / 34) | water damage restoration service colorado springs (110 / 20) | 2 |
+| /services/flood-damage-restoration/ | flood damage restoration colorado springs (320 / 24) | flood restoration (210 / 26), flood remediation company (170 / 13), flood damage repair (140 / 11), flood cleanup (90 / 2) | 2 |
+| /services/mold-remediation/ | mold remediation colorado springs (480 / 16) | mold removal (390 / 10), mold mitigation (260 / 7) | 2 |
+| /services/water-removal-cleanup/ | water cleanup colorado springs (50 / 10) | water damage cleanup (50 / 32) | 2 |
+| /services/sewage-cleanup/ | sewage cleanup colorado springs (70 / 1) | sewage backup cleanup (40 / n/a) | 2 |
+| /services/emergency-water-damage/ | emergency water damage colorado springs (70 / 14) | emergency water damage cleanup (10) | 3 |
+| /services/basement-flooding/ | basement flooding cleanup colorado springs (20 / n/a) | flooded basement, window wells | 3 |
+| /services/burst-pipe-water-damage/ | burst pipe water damage colorado springs (to validate) | frozen pipe damage | 3 |
+| /services/mold-inspection-testing/ | mold inspection colorado springs (170 / 14) | mold testing (140 / 19), mold inspectors (110 / 11) | 3 |
+
+Low or missing volume still counts as real demand. "24 hour" keywords are not targeted, because LeadSmart wording rules do not allow the claim.
+
+## 2. No-overlap rules
+- Home: whole topic, first-hour steps, local causes, insurance and cost summaries. Water categories are explained in depth on the water removal page.
+- Flood page: outside water. Basement page: any water below grade. Burst pipe page: supply-line water.
+- Sewage page: contaminated water cleanup only. Sewer pipe repair belongs to the planned separate sewer and water line site for Colorado Springs.
+
+## 3. Locations (to research in Build 4)
+Old Colorado City & Westside · Downtown & Old North End · Broadmoor & Cheyenne Cañon · Rockrimmon & Mountain Shadows · Briargate & Northgate · Powers Corridor & Stetson Hills · Manitou Springs · Fountain & Security-Widefield · Monument
+
+## 4. Competitor benchmark (home)
+| Page | Words (est.) | Gap covered here |
+|---|---|---|
+| cc-restoration.com water and flood | ~1,500 | Cost factors, asbestos rule, flood vs. burst pipe insurance, burn-scar flooding |
+| atirestoration.com Colorado Springs | ~1,500-1,800 | Local causes, step-by-step process, cost factors, claim steps |
+
+Top 10 also holds ServPro, RestoPros, BBB, Facebook, Yelp, Blusky and cmsrestorationco.com (authority score 10).
+
+## 5. Local facts and sources
+| Fact | Source |
+|---|---|
+| Dry within 24-48 hours | EPA, Brief Guide to Mold |
+| Burst pipes generally covered; flood unlikely to be | Colorado Division of Insurance |
+| Asbestos trigger levels: 32 sq ft / 50 linear ft / 55-gal drum (single-family) | CDPHE |
+| Aug 9 2013: ~1.5 in. of rain on Waldo Canyon burn area flooded Manitou Springs | USGS |
+| Freeze/thaw is the most common cause of main breaks | Colorado Springs Utilities |
+| Water line responsibility starts at the curb stop | Colorado Springs Utilities |
+| No state license for mold remediation | inspectandtest.net guides, 2026 (secondary source; re-check for the mold page) |
+| One-party call recording; 30-day breach notice; Privacy Act thresholds | C.R.S. 18-9-303, 6-1-716, 6-1-1304 |
+
+## 6. Word targets
+Home 1,200-1,800 · Services 1,000-1,500 or above the strongest competitor · Locations 800-1,200 · Guides 1,000-2,000
