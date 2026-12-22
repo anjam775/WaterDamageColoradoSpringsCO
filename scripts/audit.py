@@ -172,6 +172,23 @@ def main():
         n = len(inbound.get(path, ()))
         if n < 3:
             issues.append((path, f"only {n} in-text inbound pages"))
+    # Pages that cite sources must also link at least two of them from the text itself.
+    for path in sorted(existing):
+        f = ROOT / path.strip("/") / "index.html"
+        if not f.exists():
+            continue
+        body = re.search(r"<main.*?>(.*)</main>", f.read_text(), re.S).group(1)
+        listed = re.search(r'<ul class="sources">.*?</ul>', body, re.S)
+        if listed:
+            text = body.replace(listed.group(0), "")
+            urls = re.findall(r'<a href="(https?://[^"]+)" target="_blank" rel="noopener">', text)
+            if len(set(urls)) < 2:
+                issues.append((path, "fewer than 2 in-text source links"))
+            for u in set(urls):
+                if u not in listed.group(0):
+                    issues.append((path, f"in-text external link not in Sources: {u}"))
+                if urls.count(u) > 1:
+                    issues.append((path, f"external link repeated in text: {u}"))
     # Location pages must share under 40% of their 5-word phrases with any other location page.
     phrases = {}
     for path in sorted(x for x in existing if re.fullmatch(r"/locations/[^/]+/", x)):

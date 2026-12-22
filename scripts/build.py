@@ -579,7 +579,11 @@ def main():
         out_path = meta.get("file") or (meta["path"].strip("/") + "/index.html" if meta["path"] != "/" else "index.html")
         dest = OUT / out_path
         dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(render(meta, body))
+        page = render(meta, body)
+        # Links to other websites open in a new tab.
+        page = re.sub(r'<a href="(https?://(?!%s)[^"]+)"(?: rel="noopener")?>' % re.escape(SITE["domain"].split("//")[1]),
+                      r'<a href="\1" target="_blank" rel="noopener">', page)
+        dest.write_text(page)
         built.append((meta["path"], meta.get("robots", "index,follow"), meta.get("priority", "0.5")))
     # sitemap.xml
     urls = []

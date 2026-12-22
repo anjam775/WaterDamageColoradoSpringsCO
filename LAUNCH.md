@@ -10,6 +10,7 @@ Work from top to bottom. **Owner** steps need your accounts. **Claude** steps ha
 ## 2. Phone number (Claude)
 - [ ] `python3 scripts/set_phone.py 719XXXXXXX`
 - [ ] `python3 scripts/launch_check.py` must end with READY TO LAUNCH
+- [ ] Open every external source link once and replace any that no longer load
 - [ ] Commit and push
 
 ## 3. Domain (Owner)

@@ -52,6 +52,8 @@ Done:
 - Security headers allow Cloudflare Web Analytics
 - Home page trimmed from 2,123 to 1,800 words
 - Contact form code retested with a simulated email service: missing keys, bad ZIP, good lead and spam all behave correctly
+- In-text source links added: 80 links on 20 pages, placed on the phrase that relies on each source and opening in a new tab. The Sources list stays at the bottom. `audit.py` now requires at least 2 on every page that lists sources
+- **Open item:** re-open every external link before launch to confirm that it still loads (only two could be opened on this pass)
 - Domain checked again: no registry record on 2026-12-22
 
 Waiting: phone number, domain, Cloudflare project, Resend key and lead inbox. **Do not connect the domain while the temporary number is on the site.**
