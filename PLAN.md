@@ -24,8 +24,17 @@ Low or missing volume still counts as real demand. "24 hour" keywords are not ta
 - Flood page: outside water. Basement page: any water below grade. Burst pipe page: supply-line water.
 - Sewage page: contaminated water cleanup only. Sewer pipe repair belongs to the planned separate sewer and water line site for Colorado Springs.
 
-## 3. Locations (to research in Build 4)
-Old Colorado City & Westside · Downtown & Old North End · Broadmoor & Cheyenne Cañon · Rockrimmon & Mountain Shadows · Briargate & Northgate · Powers Corridor & Stetson Hills · Manitou Springs · Fountain & Security-Widefield · Monument
+## 3. Locations (Build 4 ✅)
+| URL | Main phrase | Monthly searches |
+|---|---|---|
+| /locations/manitou-springs/ | water damage restoration manitou springs (50 / KD 0) | group about 160 |
+| /locations/fountain-security-widefield/ | water damage restoration company fountain co | 40, plus Security 10 |
+| /locations/monument/ | water damage monument co | 30 |
+| /locations/west-side-foothills/ | water damage restoration west colorado springs | Rockrimmon 10, Broadmoor 0 |
+| /locations/downtown-old-north-end/ | water damage restoration downtown colorado springs | not checked |
+| /locations/briargate-powers/ | water damage restoration briargate | 10 |
+
+Six city neighborhood pages were grouped into three because demand is too small for separate pages. Split one out only if Search Console shows real searches for it.
 
 ## 4. Competitor benchmark (home)
 | Page | Words (est.) | Gap covered here |
@@ -71,6 +80,12 @@ An InspectAndTest mold inspection guide (~2,300-2,500 words, not in the top 10) 
 | May-June 2015 rain flooded basements citywide; 150+ sump pumps fixed by one company | The Gazette |
 | ERMI dust test not recommended for routine home use | EPA |
 | No state license for mold remediation | inspectandtest.net guides, 2026 (secondary source; re-check for the mold page) |
+| Manitou Springs: 71 sq mi drainage above town; Williams Canyon box culvert, final 1,100 ft | FEMA Flood Insurance Study |
+| Fountain: May 1935 and June 1965 floods; storms May-August | FEMA Flood Insurance Study |
+| Service line blockages are the customer's in Widefield and Woodmoor | District websites |
+| Waldo Canyon Fire: nearly 18,000 acres, 347 homes; Camp Creek pond finished 2020 | City of Colorado Springs |
+| Old North End average build year 1904, Old Colorado City 1909, Skyway 1955 | Great Colorado Homes (real estate guide) |
+| Aug 29 2016 hail and flood east of downtown; 135 inspections planned | The Gazette |
 | One-party call recording; 30-day breach notice; Privacy Act thresholds | C.R.S. 18-9-303, 6-1-716, 6-1-1304 |
 
 ## 6. Word targets

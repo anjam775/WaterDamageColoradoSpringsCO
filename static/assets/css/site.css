@@ -13,6 +13,7 @@ p{margin:0 0 14px}ul,ol{margin:0 0 16px;padding-left:22px}li{margin-bottom:6px}
 .steps li:before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:6px;background:var(--navy);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
 .checks{list-style:none;padding:0}.checks li{padding-left:28px;position:relative}
 .checks li:before{content:"";position:absolute;left:4px;top:9px;width:12px;height:7px;border-left:3px solid var(--rock);border-bottom:3px solid var(--rock);transform:rotate(-45deg)}
+.spaced{margin-top:46px}
 .table-wrap{overflow-x:auto;margin:0 0 18px}
 table{border-collapse:collapse;width:100%;min-width:560px;background:#fff;font-size:16px}
 th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}

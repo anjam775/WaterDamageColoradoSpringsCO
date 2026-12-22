@@ -40,6 +40,7 @@ SITE = {
 NAV = [
     ("/", "Home"),
     ("/services/", "Services"),
+    ("/locations/", "Locations"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
 ]
@@ -57,15 +58,12 @@ SERVICES = [
 ]
 # Location pages: (slug, label, short description). Linked when built.
 LOCATIONS = [
-    ("old-colorado-city-westside", "Old Colorado City &amp; Westside", ""),
-    ("downtown-old-north-end", "Downtown &amp; Old North End", ""),
-    ("broadmoor-cheyenne-canon", "Broadmoor &amp; Cheyenne Ca\u00f1on", ""),
-    ("rockrimmon-mountain-shadows", "Rockrimmon &amp; Mountain Shadows", ""),
-    ("briargate-northgate", "Briargate &amp; Northgate", ""),
-    ("powers-stetson-hills", "Powers Corridor &amp; Stetson Hills", ""),
-    ("manitou-springs", "Manitou Springs (nearby)", ""),
-    ("fountain-security-widefield", "Fountain &amp; Security-Widefield (nearby)", ""),
-    ("monument", "Monument (nearby)", ""),
+    ("west-side-foothills", "West side &amp; foothills", "Old Colorado City, Broadmoor, Rockrimmon and Mountain Shadows: runoff, seepage and older homes."),
+    ("downtown-old-north-end", "Downtown &amp; Old North End", "Century-old houses, Shooks Run, storefronts and lofts with aging pipes and low basements."),
+    ("briargate-powers", "Briargate &amp; Powers corridor", "Northgate to Stetson Hills: finished basements, sump pumps and hail."),
+    ("manitou-springs", "Manitou Springs", "Creek and canyon floods, hillside homes and historic buildings in 80829."),
+    ("fountain-security-widefield", "Fountain &amp; Security-Widefield", "Fountain Creek and Jimmy Camp Creek, separate sewer districts and military rentals."),
+    ("monument", "Monument &amp; Tri-Lakes", "Woodmoor and Palmer Lake too: frozen pipes, ice dams, snowmelt and wells."),
 ]
 BUILT = set()  # filled in main() with every built path
 POSTS = []     # list of post meta dicts, filled in main()
@@ -142,6 +140,7 @@ def glossary_link(html, limit=4):
     return "".join(parts)
 FOOTER_LINKS = [
     ("/services/", "Services"),
+    ("/locations/", "Locations"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
     ("/disclaimer/", "Disclaimer"),
@@ -293,7 +292,7 @@ def footer():
     </div>
     <nav aria-label="Footer"><h2 class="foot-h">Company</h2><ul class="foot-links">{links}</ul></nav>
     <div><h2 class="foot-h">Service area</h2>
-      <p>Colorado Springs and El Paso County, Colorado, including nearby Manitou Springs, Fountain, Security-Widefield and Monument.</p>
+      <p>Colorado Springs and El Paso County, Colorado, including nearby Manitou Springs, Fountain, Security-Widefield and Monument. See <a href="/locations/">all areas</a>.</p>
     </div>
   </div>
   <div class="wrap">{disclosure()}

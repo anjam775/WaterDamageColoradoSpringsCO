@@ -172,6 +172,22 @@ def main():
         n = len(inbound.get(path, ()))
         if n < 3:
             issues.append((path, f"only {n} in-text inbound pages"))
+    # Location pages must share under 40% of their 5-word phrases with any other location page.
+    phrases = {}
+    for path in sorted(x for x in existing if re.fullmatch(r"/locations/[^/]+/", x)):
+        body = (ROOT / path.strip("/") / "index.html").read_text()
+        body = re.search(r"<main.*?>(.*)</main>", body, re.S).group(1)
+        words = re.findall(r"[a-z0-9']+", re.sub(r"<[^>]+>", " ", body).lower())
+        phrases[path] = {tuple(words[i:i + 5]) for i in range(len(words) - 4)}
+    top = (0, "", "")
+    for a in phrases:
+        for b in phrases:
+            if a < b:
+                share = len(phrases[a] & phrases[b]) / min(len(phrases[a]), len(phrases[b]))
+                top = max(top, (share, a, b))
+                if share > 0.4:
+                    issues.append((a, f"{share:.0%} of phrases shared with {b}"))
+    print(f"Highest overlap between location pages (cards included): {top[0]:.0%} {top[1]} {top[2]}")
     print("page | words(main) | title | meta | KB")
     for r in rows:
         print(" | ".join(map(str, r)))
