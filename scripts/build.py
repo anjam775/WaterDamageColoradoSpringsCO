@@ -39,6 +39,7 @@ SITE = {
 # so no link ever points at a missing page.
 NAV = [
     ("/", "Home"),
+    ("/services/", "Services"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
 ]
@@ -47,7 +48,7 @@ NAV = [
 SERVICES = [
     ("flood-damage-restoration", "Flood damage restoration", "Pumping out, cleaning and drying after a flash flood, creek overflow or heavy storm runoff."),
     ("emergency-water-damage", "Emergency water damage", "First-hours help: stopping the source, removing standing water and protecting belongings."),
-    ("water-removal-cleanup", "Water removal and cleanup", "Extracting water from carpet, pad, hardwood and concrete, then drying the structure."),
+    ("water-extraction", "Water extraction and removal", "Pulling water from carpet, pad, hardwood and concrete, then drying the structure."),
     ("burst-pipe-water-damage", "Burst and frozen pipe damage", "Cleanup and drying after a pipe freezes, splits and floods a wall, ceiling or basement."),
     ("basement-flooding", "Basement flooding cleanup", "Clearing water from finished and unfinished basements, crawl spaces and window wells."),
     ("sewage-cleanup", "Sewage cleanup", "Removing contaminated water after a backup, then cleaning and disinfecting what can be saved."),
@@ -140,6 +141,7 @@ def glossary_link(html, limit=4):
         parts[i] = part
     return "".join(parts)
 FOOTER_LINKS = [
+    ("/services/", "Services"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
     ("/disclaimer/", "Disclaimer"),
@@ -239,7 +241,7 @@ def disclosure():
 
 def header(path):
     links = "".join(
-        f'<li><a href="{href}"{" aria-current=\"page\"" if href == path else ""}>{label}</a></li>'
+        f'<li><a href="{href}"{" aria-current=\"page\"" if href == path or (href != "/" and path.startswith(href)) else ""}>{label}</a></li>'
         for href, label in NAV)
     return f'''<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">

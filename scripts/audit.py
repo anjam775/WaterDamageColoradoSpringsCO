@@ -150,6 +150,28 @@ def main():
         if kb > 100: issues.append((rel, f"HTML {kb:.0f} KB"))
         if not parser.imgs_ok: issues.append((rel, "img missing alt/width/height"))
         rows.append((rel, words, len(t), len(d), round(kb, 1)))
+    # repeated sentences (14+ words) and in-text inbound links
+    seen, inbound = {}, {}
+    for p in pages:
+        rel = "/" + str(p.relative_to(ROOT)).replace("index.html", "")
+        m = re.search(r"<main[^>]*>(.*)</main>", p.read_text(), re.S).group(1)
+        m = re.sub(r'<div class="card">.*?</div>', "", m, flags=re.S)
+        for block in re.findall(r"<(?:p|li|td|dd)\b[^>]*>(.*?)</(?:p|li|td|dd)>", m, re.S):
+            for href in set(re.findall(r'<a href="(/services/[^"#]+/|/locations/[^"#]+/|/blog/[^"#]+/)"', block)):
+                if href != rel:
+                    inbound.setdefault(href, set()).add(rel)
+            text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", block))
+            for s in re.split(r"(?<=[.?!])\s", text):
+                if len(s.split()) >= 14:
+                    seen.setdefault(s.strip(), set()).add(rel)
+    for s, where in seen.items():
+        content = {w for w in where if w not in ("/terms/", "/disclaimer/", "/privacy-policy/")}
+        if len(content) > 1 and "referral service. Calls may" not in s and "Last reviewed" not in s and "general information" not in s:
+            issues.append((sorted(content)[0], f"sentence repeated on {sorted(content)[1:]}: {s[:80]}"))
+    for path in sorted(x for x in existing if re.fullmatch(r"/(services|locations|blog)/[^/]+/", x)):
+        n = len(inbound.get(path, ()))
+        if n < 3:
+            issues.append((path, f"only {n} in-text inbound pages"))
     print("page | words(main) | title | meta | KB")
     for r in rows:
         print(" | ".join(map(str, r)))
