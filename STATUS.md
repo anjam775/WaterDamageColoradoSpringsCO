@@ -1,6 +1,6 @@
 # STATUS: Springs Dry Pros (waterdamagerestorationcoloradosprings.us)
 
-**Last updated:** 2026-12-22 · **Current build:** Build 4 complete · **Repo:** github.com/anjam775/WaterDamageColoradoSpringsCO
+**Last updated:** 2026-12-22 · **Current build:** Build 5 complete · **Repo:** github.com/anjam775/WaterDamageColoradoSpringsCO
 
 Updated after every step and build. Every step is also logged in `RECORD_REGISTER.md`.
 
@@ -25,29 +25,28 @@ Updated after every step and build. Every step is also logged in `RECORD_REGISTE
 - Build 1: home, About, Contact, legal pages, form, technical setup
 - Build 2: services hub and 4 service pages
 - Build 3: last 4 service pages
+- Build 4: locations hub and 6 area pages
 
-## Current step: Build 4 (done)
-- Locations hub and 6 area pages; "Locations" added to the menu and footer
-- The planned 9 areas were cut to 6. City neighborhoods showed almost no searches, so six neighborhood pages were grouped into three
+## Current step: Build 5 (done)
+- Guides hub, 5 guides and a 73-term glossary; "Guides" added to the menu, both added to the footer
 
-| Page | Demand (Semrush US, Dec 2026) | Words |
-|---|---|---|
-| /locations/manitou-springs/ | about 160/mo as a group, average KD 3 | 1,037 |
-| /locations/fountain-security-widefield/ | about 40/mo Fountain, 10/mo Security | 1,083 |
-| /locations/monument/ | about 30/mo | 1,076 |
-| /locations/west-side-foothills/ | Rockrimmon 10/mo, Broadmoor 0; others not checked | 989 |
-| /locations/downtown-old-north-end/ | not checked | 1,055 |
-| /locations/briargate-powers/ | Briargate 10/mo; others not checked | 1,028 |
+| Page | Primary keyword (Semrush US, Dec 22 2026) | Words | Longest page read (est.) |
+|---|---|---|---|
+| /blog/asbestos-testing-colorado-springs/ | asbestos testing colorado springs (140 / KD 4); group 240 | 1,657 | InspectAndTest ~2,000 |
+| /blog/does-homeowners-insurance-cover-water-damage/ | does homeowners insurance cover water damage (3,600 / KD 41, national) | 1,634 | The Zebra ~1,400 |
+| /blog/flood-insurance-colorado/ | flood insurance colorado (140 / KD 2) | 1,611 | Kin ~2,100 |
+| /blog/how-long-to-dry-out-water-damage/ | how long does it take to dry out water damage (30 / KD 9) | 1,575 | SERVPRO ~1,350 |
+| /blog/water-damage-restoration-cost/ | water damage restoration cost (1,000 / KD 20, national) | 1,401 | HomeAdvisor ~2,000 |
 
-- "Local note" links added on all 8 service pages, area links on the home page
-- Audit: 0 issues on 25 pages, sitemap 24 URLs. New check: no two area pages share more than 22% of their phrases (limit 40%)
-- Reading grades 7.0-7.9 on the new pages. No console errors or sideways scroll at 360, 768 and 1280 px
+- Three guides are shorter than the longest page read. They were not padded to match
+- Each guide links to the other 4, its main page and 4 areas. Every service page lists 3 guides and links to 2 in the text
+- Audit: 0 issues on 32 pages, sitemap 31 URLs. Reading grades 5.5-7.4 on the guides
+- Prices shown in the cost and flood guides are published figures credited to HomeAdvisor, Kin and the state, not quotes
+- **Re-check by March 19, 2027:** the flood guide says federal flood insurance is authorized through that date
+- Home page is about 2,120 words, over the 1,800 target
 
-## Next step: Build 6 launch prep (recommended before Build 5)
-The site now has every page it needs to earn calls. A new domain takes time to rank, so launching first and adding guides afterward starts that clock sooner. Needs the owner items below.
-
-## Coming after that
-- Build 5: guides and glossary (can be done while waiting for launch items)
+## Next step: Build 6 (launch)
+All planned pages are built. Launch needs the owner items below.
 
 ## Needed from the owner
 - [ ] Register the domain at Spaceship

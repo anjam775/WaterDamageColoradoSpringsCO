@@ -36,6 +36,17 @@ Low or missing volume still counts as real demand. "24 hour" keywords are not ta
 
 Six city neighborhood pages were grouped into three because demand is too small for separate pages. Split one out only if Search Console shows real searches for it.
 
+### Guides (Build 5 ✅)
+| URL | Primary keyword (vol / KD) | Main page supported |
+|---|---|---|
+| /blog/asbestos-testing-colorado-springs/ | asbestos testing colorado springs (140 / 4) | Mold remediation |
+| /blog/does-homeowners-insurance-cover-water-damage/ | does homeowners insurance cover water damage (3,600 / 41) | Burst pipe |
+| /blog/flood-insurance-colorado/ | flood insurance colorado (140 / 2) | Flood damage restoration |
+| /blog/how-long-to-dry-out-water-damage/ | how long does it take to dry out water damage (30 / 9) | Water extraction |
+| /blog/water-damage-restoration-cost/ | water damage restoration cost (1,000 / 20) | Home |
+
+Next guide idea: water-damaged drywall repair ("fixing water damaged drywall" 480 / 17, "drywall water damage" 590 / 21).
+
 ## 4. Competitor benchmark (home)
 | Page | Words (est.) | Gap covered here |
 |---|---|---|

@@ -155,7 +155,7 @@ def main():
     for p in pages:
         rel = "/" + str(p.relative_to(ROOT)).replace("index.html", "")
         m = re.search(r"<main[^>]*>(.*)</main>", p.read_text(), re.S).group(1)
-        m = re.sub(r'<div class="card">.*?</div>', "", m, flags=re.S)
+        m = re.sub(r'<div class="card(?: post-card)?">.*?</div>|<p class="byline">.*?</p>', "", m, flags=re.S)
         for block in re.findall(r"<(?:p|li|td|dd)\b[^>]*>(.*?)</(?:p|li|td|dd)>", m, re.S):
             for href in set(re.findall(r'<a href="(/services/[^"#]+/|/locations/[^"#]+/|/blog/[^"#]+/)"', block)):
                 if href != rel:

@@ -46,6 +46,7 @@ a:focus-visible,.btn:focus-visible,summary:focus-visible,.form :focus-visible{ou
 .post-head{background:var(--ice);padding:34px 0 10px}.post-head h1{font-size:clamp(28px,4.2vw,42px);line-height:1.18;color:var(--navy);margin:6px 0 10px}
 .post-cat{display:inline-block;background:var(--navy);color:#fff;font-size:13px;font-weight:700;border-radius:4px;padding:3px 10px;margin:0 0 6px}
 .byline{color:var(--muted);font-size:15px;margin-bottom:18px}.post-img,.post-card img{display:block;width:100%;height:auto;border-radius:6px;margin-bottom:10px}
+.card .post-cat{color:#fff;font-size:13px;margin:0 0 8px}.wrap.narrow+.wrap{margin-top:34px}
 .author-box{background:var(--ice);border-radius:6px;padding:16px 20px;margin:22px 0;font-size:15px}
 .glossary dt{font-weight:700;color:var(--navy);margin-top:18px;scroll-margin-top:90px}.glossary dd{margin:4px 0 0}
 .letters{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}.letters a{display:inline-block;padding:4px 10px;border:1px solid var(--line);border-radius:6px;text-decoration:none}

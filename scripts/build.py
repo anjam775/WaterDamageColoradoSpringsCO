@@ -41,6 +41,7 @@ NAV = [
     ("/", "Home"),
     ("/services/", "Services"),
     ("/locations/", "Locations"),
+    ("/blog/", "Guides"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
 ]
@@ -114,15 +115,21 @@ def glossary_link(html, limit=4):
     used = set()
     parts = re.split(r"(<[^>]+>)", html)
     in_p = in_a = 0
+    skip = in_cards = False
     for i, part in enumerate(parts):
         if part.startswith("<"):
             tag = part.lower()
+            if 'class="cta-box"' in tag or 'class="lead"' in tag or 'class="cards"' in tag or 'class="note"' in tag: skip = True
             if tag.startswith("<p"): in_p += 1
-            elif tag.startswith("</p"): in_p -= 1
+            elif tag.startswith("</p"):
+                in_p -= 1
+                if not in_cards: skip = False
+            if 'class="cards"' in tag: in_cards = True
+            if tag.startswith("<h2"): in_cards = skip = False
             elif tag.startswith("<a "): in_a += 1
             elif tag.startswith("</a"): in_a -= 1
             continue
-        if not in_p or in_a or done >= limit:
+        if not in_p or in_a or skip or done >= limit:
             continue
         for g in terms:
             if done >= limit:
@@ -141,6 +148,8 @@ def glossary_link(html, limit=4):
 FOOTER_LINKS = [
     ("/services/", "Services"),
     ("/locations/", "Locations"),
+    ("/blog/", "Guides"),
+    ("/glossary/", "Glossary"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
     ("/disclaimer/", "Disclaimer"),
@@ -176,6 +185,7 @@ def expand(text):
         "HERO_ART": (ROOT / "scripts" / "hero.svg").read_text().strip(),
         "OWNER": SITE["owner"],
         "UPDATED": SITE["updated_human"],
+        "TERMCOUNT": str(len(GLOSSARY)),
         "CALL_BUTTON": call_button(),
         "CALL_BUTTON_LIGHT": call_button("btn btn-light"),
     }
@@ -353,6 +363,11 @@ def render(meta, body):
     if bc:
         graph.append(bc)
     graph += meta.get("extraSchema", [])
+    if meta.get("blogHub"):
+        graph.append({"@type": "Blog", "@id": url + "#blog", "name": SITE["brand"] + " Guides", "url": url,
+                      "publisher": {"@id": d + "/#organization"}, "inLanguage": "en-US",
+                      "blogPost": [{"@type": "BlogPosting", "@id": d + m["path"] + "#article", "headline": m["h1"],
+                                    "url": d + m["path"], "datePublished": m["post"]["published"]} for m in POSTS]})
     if meta.get("glossary"):
         graph.append({
             "@type": "DefinedTermSet",
@@ -436,6 +451,8 @@ def render(meta, body):
                   f'See the <a href="/editorial-policy/">editorial policy</a> and <a href="/disclaimer/">disclaimer</a>.</p></div>')
         body = head + body.replace("{{AUTHOR}}", author)
         body = body.replace("{{RELATED_POSTS}}", post_cards(pm.get("related", [])))
+        pass
+    if meta.get("post") or path.startswith(("/services/", "/locations/")):
         body = glossary_link(body)
     if meta.get("faq"):
         graph.append({
@@ -518,14 +535,14 @@ def make_cover(m):
     from PIL import Image
     out = OUT / m["path"].strip("/")
     out.mkdir(parents=True, exist_ok=True)
-    lines = textwrap.wrap(_h.unescape(m["h1"]), 30)[:3]
-    tspans = "".join(f'<tspan x="80" dy="{0 if i == 0 else 76}">{_h.escape(l)}</tspan>' for i, l in enumerate(lines))
+    lines = textwrap.wrap(_h.unescape(m["h1"]), 27)[:4]
+    tspans = "".join(f'<tspan x="80" dy="{0 if i == 0 else (76 if len(lines) < 4 else 68)}">{_h.escape(l)}</tspan>' for i, l in enumerate(lines))
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
-<rect width="1200" height="630" fill="#17263d"/><path d="M0 560 H760 a70 70 0 0 1 70 70" fill="none" stroke="#24508a" stroke-width="56"/>
-<path d="M0 560 H760 a70 70 0 0 1 70 70" fill="none" stroke="#e88a6f" stroke-width="7" stroke-dasharray="24 16"/>
+<rect width="1200" height="630" fill="#17263d"/><path d="M620 630 L820 420 L900 500 L1010 360 L1200 560 V630 Z" fill="#b23a1e"/>
+<path d="M0 575 q75 -34 150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 V630 H0 Z" fill="#24508a"/>
 <rect x="80" y="70" width="{40 + 16*len(m["post"]["category"])}" height="46" rx="23" fill="#e88a6f"/>
 <text x="100" y="101" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#17263d">{_h.escape(m["post"]["category"])}</text>
-<text x="80" y="220" font-family="DejaVu Sans" font-size="62" font-weight="bold" fill="#ffffff">{tspans}</text>
+<text x="80" y="{205 if len(lines) < 4 else 190}" font-family="DejaVu Sans" font-size="{62 if len(lines) < 4 else 56}" font-weight="bold" fill="#ffffff">{tspans}</text>
 <text x="80" y="505" font-family="DejaVu Sans" font-size="28" fill="#e88a6f" font-weight="bold">Springs Dry Pros · Guides</text>
 </svg>'''
     svg_path = out / "cover.svg"
