@@ -12,10 +12,10 @@ Data: Semrush US database, Dec 21-22 2026. Payouts: Helpful-tortoise coverage, t
 | /services/mold-remediation/ | mold remediation colorado springs (480 / 16) | mold removal (390 / 10), mold mitigation (260 / 7) | 2 ✅ |
 | /services/water-extraction/ | water extraction colorado springs (210 / 0) | water removal (70 / 10), water cleanup (50 / 10), emergency water extraction (30) | 2 ✅ |
 | /services/sewage-cleanup/ | sewage cleanup colorado springs (70 / 1) | sewage backup cleanup (40 / n/a) | 2 ✅ |
-| /services/emergency-water-damage/ | emergency water damage colorado springs (70 / 14) | emergency water damage cleanup (10) | 3 |
-| /services/basement-flooding/ | basement flooding cleanup colorado springs (20 / n/a) | flooded basement, window wells | 3 |
-| /services/burst-pipe-water-damage/ | frozen pipe repair colorado springs co (50 / 1) | pipe burst colorado springs (50 / 10), burst pipe repair (20) | 3 |
-| /services/mold-inspection-testing/ | mold inspection colorado springs (170 / 14) | mold testing (140 / 19), mold inspectors (110 / 11) | 3 |
+| /services/emergency-water-damage/ | emergency water damage colorado springs (70 / 14) | emergency water damage cleanup (10), repair (10) | 3 ✅ |
+| /services/basement-flooding/ | basement flooding cleanup colorado springs (20 / n/a) | flooded basement, basement water removal | 3 ✅ |
+| /services/burst-pipe-water-damage/ | pipe burst colorado springs (50 / 10) | frozen pipe repair colorado springs co (50 / 1), burst pipe repair (20) | 3 ✅ |
+| /services/mold-inspection-testing/ | mold inspection colorado springs (170 / 14) | mold testing (140 / 19), mold inspectors (110 / 11) | 3 ✅ |
 
 Low or missing volume still counts as real demand. "24 hour" keywords are not targeted, because LeadSmart wording rules do not allow the claim.
 
@@ -44,6 +44,15 @@ Top 10 also holds ServPro, RestoPros, BBB, Facebook, Yelp, Blusky and cmsrestora
 | mold remediation | springsmold.com (ranks 1st) | ~450-500 | 1,567 | Process, containment levels, renter law, hiring checks |
 An InspectAndTest guide (~1,800-2,000 words, not in the top 10) was also read for mold. "Water extraction" top 10 was not pulled; "water cleanup" was used.
 
+### Service page benchmarks (Build 3)
+| Keyword | Page read | Words (est.) | Ours | Gap covered |
+|---|---|---|---|---|
+| mold inspection | springsmold.com (ranks 1st) | ~450-500 | 1,466 | When to skip testing, test types and limits, reading a report |
+| pipe burst / frozen pipe | Mr. Rooter Colorado Springs | ~700 | 1,570 | Water cleanup, thawing steps, insurance |
+| basement flooding | ServiceMaster Colorado Springs | ~600 | 1,379 | Finding the source, safe pumping, which policy may pay |
+| emergency water damage | No dedicated competitor page read; top 10 is mostly ServPro storm pages, Yelp, Facebook and Thumbtack | - | 1,416 | Who to call first, urgency levels |
+An InspectAndTest mold inspection guide (~2,300-2,500 words, not in the top 10) was also read; ours is shorter.
+
 ## 5. Local facts and sources
 | Fact | Source |
 |---|---|
@@ -57,6 +66,10 @@ An InspectAndTest guide (~1,800-2,000 words, not in the top 10) was also read fo
 | Owner maintains the wastewater line up to and including the main connection; permit before repair | City Code 12.5.410 |
 | Basement flood coverage limits | FEMA |
 | Containment by size (10 / 100 sq ft); sampling and bleach guidance | EPA |
+| At least 25 burst pipe or sprinkler calls in about 4 days, January 2024 | The Gazette |
+| January 2025 average low 12.6 F, 5.9 below normal; tied 10th coldest | NWS Pueblo |
+| May-June 2015 rain flooded basements citywide; 150+ sump pumps fixed by one company | The Gazette |
+| ERMI dust test not recommended for routine home use | EPA |
 | No state license for mold remediation | inspectandtest.net guides, 2026 (secondary source; re-check for the mold page) |
 | One-party call recording; 30-day breach notice; Privacy Act thresholds | C.R.S. 18-9-303, 6-1-716, 6-1-1304 |
 

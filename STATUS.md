@@ -1,6 +1,6 @@
 # STATUS: Springs Dry Pros (waterdamagerestorationcoloradosprings.us)
 
-**Last updated:** 2026-12-22 · **Current build:** Build 2 complete · **Repo:** github.com/anjam775/WaterDamageColoradoSpringsCO
+**Last updated:** 2026-12-22 · **Current build:** Build 3 complete · **Repo:** github.com/anjam775/WaterDamageColoradoSpringsCO
 
 Updated after every step and build. Every step is also logged in `RECORD_REGISTER.md`.
 
@@ -21,33 +21,30 @@ Updated after every step and build. Every step is also logged in `RECORD_REGISTE
 | Form | `/contact/` to `/api/lead` to Resend. Needs `RESEND_API_KEY`, `LEAD_TO_EMAIL` (optional `LEAD_FROM_EMAIL`) |
 | Criteria | "Local Service Site SEO Criteria & AI Prompt" (Claude doc) |
 
-## Previous step: Build 1 (done)
-- Home, About, Contact, legal pages, build system, design and form function
+## Previous step: Build 2 (done)
+- Services hub, flood damage restoration, water extraction, sewage cleanup, mold remediation
 
-## Current step: Build 2 (done)
-- Services hub plus 4 service pages; "Services" added to the menu and footer
+## Current step: Build 3 (done)
+- Last 4 service pages. All 8 planned services are now live in the build
 
 | Page | Primary keyword (vol / KD) | Words |
 |---|---|---|
-| /services/ | water damage restoration services (hub) | 428 |
-| /services/flood-damage-restoration/ | flood damage restoration colorado springs (320 / 24) | 1,526 |
-| /services/water-extraction/ | water extraction colorado springs (210 / 0) | 1,375 |
-| /services/sewage-cleanup/ | sewage cleanup colorado springs (70 / 1) | 1,355 |
-| /services/mold-remediation/ | mold remediation colorado springs (480 / 16) | 1,567 |
+| /services/mold-inspection-testing/ | mold inspection colorado springs (170 / 14) | 1,466 |
+| /services/emergency-water-damage/ | emergency water damage colorado springs (70 / 14) | 1,416 |
+| /services/burst-pipe-water-damage/ | pipe burst colorado springs (50 / 10), frozen pipe repair colorado springs co (50 / 1) | 1,570 |
+| /services/basement-flooding/ | basement flooding cleanup colorado springs (20 / n/a) | 1,379 |
 
-- The water removal page now targets "water extraction" (210/mo, KD 0) instead of "water cleanup" (50/mo, KD 10)
-- Each page has a quick answer, tables, process, cost factors, Colorado rules, FAQ, sources and Service schema
-- Audit: 0 issues on 14 pages. Every service page has links from 3 or more other pages. No repeated sentences. Reading grades 6.1-7.1 on service pages and home
+- Services hub table now covers all 8 services; home page links to all 8 in text or cards
+- Audit: 0 issues on 18 pages. Every service page is linked in text from 3 or more pages. Reading grades 5.7-7.0 on service pages and home
 - No console errors or sideways scroll at 360, 768 and 1280 px
 
-## Next step: Build 3 (last 4 service pages)
-1. Emergency water damage (70/mo, KD 14)
-2. Burst and frozen pipe damage: frozen pipe repair colorado springs co (50/mo, KD 1), pipe burst colorado springs (50/mo, KD 10)
-3. Basement flooding cleanup (20/mo)
-4. Mold inspection and testing (170/mo, KD 14; testing 140/mo, KD 19)
+## Next step: Build 4 (locations hub + area pages)
+1. Check demand and payouts for each area
+2. Research each area: ZIP codes, housing age, local risks, landmarks
+3. Locations hub and "Locations" in the menu
+4. First pages: Manitou Springs, Fountain & Security-Widefield, Monument, then city areas (Old Colorado City & Westside, Downtown & Old North End, Broadmoor & Cheyenne Cañon, Rockrimmon & Mountain Shadows, Briargate & Northgate, Powers Corridor & Stetson Hills)
 
 ## Coming after that
-- Build 4: locations hub and area pages
 - Build 5: guides and glossary
 - Build 6: launch (domain, phone, Cloudflare, Resend, Search Console, Bing, analytics)
 

@@ -126,7 +126,7 @@ def main():
             dangling = [r for r in refs if r not in ids and not r.endswith(("#organization", "#website", "#business"))]
             if dangling:
                 issues.append((rel, f"dangling @id {dangling}"))
-            if "Review" in s or "aggregateRating" in s:
+            if re.search(r'"@type": "(Aggregate)?(Review|Rating)', s) or "aggregateRating" in s:
                 issues.append((rel, "rating schema present"))
             if '"address"' in s or '"geo"' in s or "openingHours" in s:
                 issues.append((rel, "address/geo/hours in schema"))
